@@ -1,28 +1,27 @@
 {
   "Authors": [
-    "Fonov V",
+    "Fonov VS",
     "Evans AC",
-    "Botteron K",
-    "Almli CR",
     "McKinstry RC",
+    "Almli CR",
     "Collins DL"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Ciric R",
     "Markiewicz CJ",
     "Esteban O"
   ],
   "Identifier": "MNIInfant",
-  "License": "See LICENSE file",
+  "License": "LicenseRef-HPND-MNI",
   "Name": "MNI Unbiased nonlinear Infant Atlases 0-4.5yr.",
-  "RRID": "SCR_008796",
+  "RRID": "RRID:SCR_008795",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/S1053-8119(09)70884-5",
     "http://nist.mni.mcgill.ca/?p=1005"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "cohort": {
     "1": {
       "age": [

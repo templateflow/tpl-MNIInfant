@@ -1,3 +1,10 @@
+2.0.0 2026-12-08
+  - template_description.json: BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line.
+  - template_description.json: RRID corrected.
+  - New files: README.md, tpl-MNIInfant_cohorts.json, tpl-MNIInfant_cohorts.tsv.
+
 ## Tue Dec  8 00:00:00 2026 - res-2 averages and coordinate codes
 The res-2 T1w, T2w and PD averages are written again from the MNI's 1 mm files
 (nihpd_asym_<range>_{t1w,t2w,pdw}.nii of nihpd_obj2_asym_nifti.zip) by
