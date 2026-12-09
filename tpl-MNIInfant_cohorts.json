@@ -19,6 +19,13 @@
       "years": "Years"
     }
   },
+  "age_reference": {
+    "Description": "What age_min and age_max count from.",
+    "Levels": {
+      "postnatal": "Birth: time since birth",
+      "postmenstrual": "The first day of the mother's last menstrual period: gestational age at birth plus time since birth"
+    }
+  },
   "sample_size": {
     "Description": "Number of participants averaged into the cohort."
   },
